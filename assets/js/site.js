@@ -78,6 +78,7 @@
       "contact.d": "ابعت تفاصيل المشروع: نوع الفيديو، المدة، والموعد اللي محتاجه.",
       "contact.phone": "اتصال",
       "contact.whatsapp": "واتساب",
+      "contact.wa.value": "ابعت رسالة",
       "contact.email": "إيميل",
       "footer.name": "عبد الرحمن سليمان",
       "footer.rights": "جميع الأعمال المعروضة هنا ملك أصحابها."
@@ -157,6 +158,7 @@
       "contact.d": "Send the project details: type of video, length, and when you need it.",
       "contact.phone": "Call",
       "contact.whatsapp": "WhatsApp",
+      "contact.wa.value": "Send a message",
       "contact.email": "Email",
       "footer.name": "Abdulrahman Suleiman",
       "footer.rights": "All work shown here belongs to its owners."
