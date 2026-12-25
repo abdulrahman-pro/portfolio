@@ -2,6 +2,39 @@
 (function () {
   "use strict";
 
+  function initScrollSpy() {
+    var links = [].slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+    if (!links.length) return;
+    var pairs = links.map(function (a) {
+      return { a: a, el: document.querySelector(a.getAttribute('href')) };
+    }).filter(function (p) { return p.el; });
+    var header = document.querySelector('.site-header');
+    var current = null;
+    function update() {
+      var offset = (header ? header.offsetHeight : 70) + 90;
+      var y = window.scrollY + offset;
+      var idx = -1;
+      pairs.forEach(function (p, i) { if (p.el.offsetTop <= y) idx = i; });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) idx = pairs.length - 1;
+      var next = idx >= 0 ? pairs[idx].a : null;
+      if (next === current) return;
+      pairs.forEach(function (p) {
+        var on = p.a === next;
+        p.a.classList.toggle('is-active', on);
+        if (on) { p.a.setAttribute('aria-current', 'true'); } else { p.a.removeAttribute('aria-current'); }
+      });
+      current = next;
+    }
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () { update(); ticking = false; });
+    }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  }
+
   var I18N = {
     ar: {
       brand: "عبد الرحمن سليمان",
@@ -277,4 +310,7 @@
 
   var year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
+
+  /* ---------- nav active state ---------- */
+  initScrollSpy();
 })();

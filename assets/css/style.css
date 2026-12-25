@@ -350,3 +350,11 @@ dialog::backdrop{background:rgba(10,14,18,.72);backdrop-filter:blur(3px)}
   .nav{gap:2px}
   .nav a{font-size:.86rem;padding:6px 9px}
 }
+/* nav active state (v6) */
+.nav a{position:relative}
+.nav a.is-active{color:#2f3e6e;background:#e8ebf5;font-weight:700}
+.nav a.is-active::after{
+  content:"";position:absolute;inset-inline:12px;bottom:3px;height:2px;
+  border-radius:2px;background:#2f3e6e;
+}
+.nav a:hover.is-active{background:#e8ebf5;color:#2f3e6e}
