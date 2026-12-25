@@ -23,6 +23,10 @@
         p.a.classList.toggle('is-active', on);
         if (on) { p.a.setAttribute('aria-current', 'true'); } else { p.a.removeAttribute('aria-current'); }
       });
+      var nav = document.querySelector('.nav');
+      if (next && nav && nav.scrollWidth > nav.clientWidth + 1) {
+        next.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+      }
       current = next;
     }
     var ticking = false;
