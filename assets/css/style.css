@@ -313,3 +313,31 @@ dialog::backdrop{background:rgba(10,14,18,.72);backdrop-filter:blur(3px)}
   .cv-item{break-inside:avoid}
   .ph{background:none;border-bottom:1px dashed #999;color:#333}
 }
+
+/* ================= logo + contact (v3) ================= */
+.brand-logo{width:26px;height:26px;border-radius:8px;flex:none;display:block}
+.hero-logo{
+  width:64px;height:64px;border-radius:18px;display:block;margin-bottom:24px;
+  box-shadow:0 10px 24px -14px rgba(17,26,34,.65);
+}
+.contact-links{
+  margin-top:30px;display:flex;gap:14px;flex-wrap:wrap;justify-content:center;
+}
+.contact-link{
+  display:flex;flex-direction:column;gap:2px;min-width:210px;
+  padding:14px 22px;border:1px solid var(--line);border-radius:16px;
+  background:var(--surface);box-shadow:var(--shadow);
+  transition:border-color .18s ease,transform .18s ease,box-shadow .18s ease;
+}
+.contact-link:hover,.contact-link:focus-visible{border-color:var(--copper);transform:translateY(-2px)}
+.cl-label{font-size:.74rem;font-weight:700;letter-spacing:.14em;color:var(--copper);text-transform:uppercase}
+.cl-value{font-weight:700;font-size:1rem;direction:ltr;unicode-bidi:embed}
+.cv-contact a{color:var(--copper);font-weight:700}
+.cv-contact a:hover{text-decoration:underline}
+@media (max-width:520px){
+  .contact-link{min-width:100%;text-align:center;align-items:center}
+  .hero-logo{width:56px;height:56px;border-radius:16px}
+}
+@media print{
+  .cv-contact a{color:#111;text-decoration:none}
+}

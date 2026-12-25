@@ -76,7 +76,9 @@
       "contact.eyebrow": "تواصل",
       "contact.t": "تحب تشتغل معايا؟",
       "contact.d": "ابعت تفاصيل المشروع: نوع الفيديو، المدة، والموعد اللي محتاجه.",
-      "contact.ph": "بيانات التواصل تُضاف قريبًا",
+      "contact.phone": "اتصال",
+      "contact.whatsapp": "واتساب",
+      "contact.email": "إيميل",
       "footer.name": "عبد الرحمن سليمان",
       "footer.rights": "جميع الأعمال المعروضة هنا ملك أصحابها."
     },
@@ -153,7 +155,9 @@
       "contact.eyebrow": "Contact",
       "contact.t": "Want to work together?",
       "contact.d": "Send the project details: type of video, length, and when you need it.",
-      "contact.ph": "Contact details coming soon",
+      "contact.phone": "Call",
+      "contact.whatsapp": "WhatsApp",
+      "contact.email": "Email",
       "footer.name": "Abdulrahman Suleiman",
       "footer.rights": "All work shown here belongs to its owners."
     }

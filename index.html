@@ -12,13 +12,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=2">
+<link rel="stylesheet" href="assets/css/style.css?v=3">
 </head>
 <body>
 
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="#top"><span class="dot"></span><span data-i18n="brand">عبد الرحمن سليمان</span></a>
+    <a class="brand" href="#top"><img class="brand-logo" src="assets/img/logo.svg" alt="" width="26" height="26"><span data-i18n="brand">عبد الرحمن سليمان</span></a>
     <nav class="nav">
       <a href="#process" data-i18n="nav.process">طريقة العمل</a>
       <a href="#work" data-i18n="nav.work">الأعمال</a>
@@ -36,6 +36,7 @@
   <!-- ================= HERO ================= -->
   <section class="hero">
     <div class="container hero-inner">
+      <img class="hero-logo" src="assets/img/logo.svg" alt="" width="64" height="64">
       <h1><span class="mark" data-i18n="hero.name">عبد الرحمن سليمان</span></h1>
       <p class="role" data-i18n="hero.role">مونتير فيديو ومحلل بيانات</p>
       <p class="lede" data-i18n="hero.lede">من فويس العميل لحد الفيديو النهائي: تفريغ، نصوص، مونتاج، وكابشنز متزامنة. وبجانب المونتاج، لوحات إكسل وتقارير تحوّل الأرقام لقرار.</p>
@@ -299,7 +300,20 @@
       <span class="eyebrow" style="justify-content:center" data-i18n="contact.eyebrow">تواصل</span>
       <h2 data-i18n="contact.t">تحب تشتغل معايا؟</h2>
       <p data-i18n="contact.d">ابعت تفاصيل المشروع: نوع الفيديو، المدة، والموعد اللي محتاجه.</p>
-      <div class="placeholder" data-i18n="contact.ph">بيانات التواصل تُضاف قريبًا</div>
+      <div class="contact-links">
+        <a class="contact-link" href="tel:+201068406221">
+          <span class="cl-label" data-i18n="contact.phone">اتصال</span>
+          <span class="cl-value">+20 106 840 6221</span>
+        </a>
+        <a class="contact-link" href="https://wa.me/201068406221" target="_blank" rel="noopener">
+          <span class="cl-label" data-i18n="contact.whatsapp">واتساب</span>
+          <span class="cl-value">+20 106 840 6221</span>
+        </a>
+        <a class="contact-link" href="mailto:apodxplas@gmail.com">
+          <span class="cl-label" data-i18n="contact.email">إيميل</span>
+          <span class="cl-value">apodxplas@gmail.com</span>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -320,6 +334,6 @@
   <div class="dialog-body" id="dialogBody"></div>
 </dialog>
 
-<script src="assets/js/site.js?v=2"></script>
+<script src="assets/js/site.js?v=3"></script>
 </body>
 </html>
