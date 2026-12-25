@@ -139,8 +139,8 @@ html[dir="ltr"] .process-note{border-radius:12px 0 0 12px}
   transition:transform .2s ease,box-shadow .2s ease;
 }
 .work:hover{transform:translateY(-3px);box-shadow:0 20px 40px -26px rgba(17,26,34,.55)}
-.work-media{position:relative;aspect-ratio:4/3;background:#efe8dc;overflow:hidden;cursor:pointer;border:0;padding:0;width:100%}
-.work-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.work-media{position:relative;aspect-ratio:4/5;background:#efe8dc;overflow:hidden;cursor:pointer;border:0;padding:0;width:100%}
+.work-media img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .5s ease}
 .work:hover .work-media img{transform:scale(1.03)}
 .play{
   position:absolute;inset-inline-start:16px;bottom:16px;
