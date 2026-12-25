@@ -54,6 +54,7 @@
       "cv.s8": "تصميم جرافيك", "cv.s8.v": "متوسط",
       "cv.edu.h": "التعليم",
       "cv.edu.ph": "يُضاف: المؤهل والجامعة وسنة التخرج",
+      "cv.edu.line": "طالب — كلية الزراعة، جامعة عين شمس",
       "cv.lang.h": "اللغات",
       "cv.l1": "العربية", "cv.l1.v": "لغة أم",
       "cv.l2": "الإنجليزية", "cv.l2.v": "A1 — مبتدئ",
@@ -63,6 +64,7 @@
       "cv.tools.design": "تصميم",
       "cv.tools.office": "أوفيس وتحليل بيانات",
       "cv.tools.audio": "صوت وتفريغ",
+      "cv.tools.audio.tool": "تفريغ صوتي تلقائي (Instinct)",
       "cv.tools.delivery": "تسليم ومشاركة",
       "footer.name": "عبد الرحمن سليمان"
     },
@@ -117,6 +119,7 @@
       "cv.s8": "Graphic design", "cv.s8.v": "Intermediate",
       "cv.edu.h": "Education",
       "cv.edu.ph": "to be added: degree, university, graduation year",
+      "cv.edu.line": "Student — Faculty of Agriculture, Ain Shams University",
       "cv.lang.h": "Languages",
       "cv.l1": "Arabic", "cv.l1.v": "Native",
       "cv.l2": "English", "cv.l2.v": "A1 — beginner",
@@ -126,6 +129,7 @@
       "cv.tools.design": "Design",
       "cv.tools.office": "Office & data analysis",
       "cv.tools.audio": "Audio & transcription",
+      "cv.tools.audio.tool": "Automatic transcription (Instinct)",
       "cv.tools.delivery": "Delivery & sharing",
       "footer.name": "Abdulrahman Suleiman"
     }
