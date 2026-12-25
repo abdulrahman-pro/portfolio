@@ -345,3 +345,8 @@ dialog::backdrop{background:rgba(10,14,18,.72);backdrop-filter:blur(3px)}
   .nav{scrollbar-width:none;-ms-overflow-style:none}
   .nav::-webkit-scrollbar{display:none}
 }
+@media (max-width:760px){
+  .header-inner{gap:12px}
+  .nav{gap:2px}
+  .nav a{font-size:.86rem;padding:6px 9px}
+}
