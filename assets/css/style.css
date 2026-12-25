@@ -358,3 +358,23 @@ dialog::backdrop{background:rgba(10,14,18,.72);backdrop-filter:blur(3px)}
   border-radius:2px;background:#2f3e6e;
 }
 .nav a:hover.is-active{background:#e8ebf5;color:#2f3e6e}
+/* tools section (v8) */
+.tools-intro{color:var(--ink-soft);font-size:.92rem;margin-bottom:16px}
+.tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.tool-cat{background:#fbf9f5;border:1px solid var(--line);border-radius:14px;padding:16px 16px 18px}
+.tool-cat h3{
+  font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-weight:800;
+  color:var(--ink);margin:0 0 12px;
+}
+.tool-chips{display:flex;flex-wrap:wrap;gap:8px;min-height:32px;align-items:flex-start}
+.tool-chip{
+  display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;
+  font-size:.85rem;font-weight:600;background:#fff;border:1px solid var(--line);color:var(--ink);
+}
+.tool-chip--ph{background:#fdf3e0;border:1px dashed #d8a44a;color:#8a5a1f;font-weight:700}
+@media print{
+  .tools-grid{grid-template-columns:repeat(2,1fr);gap:8px}
+  .tool-cat{background:#fff;padding:8px 10px;break-inside:avoid}
+  .tool-cat h3{margin-bottom:6px}
+  .tool-chip--ph{background:none;border-bottom:1px dashed #999;color:#333;border-radius:0;padding:0 2px}
+}
