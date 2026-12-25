@@ -49,7 +49,7 @@
       "cv.s3": "كابشنز وتزامن نص مع الصوت", "cv.s3.v": "متقدم",
       "cv.s4": "تصميم كروت ومحتوى بصري", "cv.s4.v": "متقدم",
       "cv.s5": "Excel — لوحات، معادلات، رسوم", "cv.s5.v": "متقدم",
-      "cv.s6": "تحليل بيانات وتقارير", "cv.s6.v": "يُحدَّد",
+      "cv.s6": "تحليل بيانات وتقارير", "cv.s6.v": "متقدم",
       "cv.s7": "Word و PowerPoint", "cv.s7.v": "متقدم",
       "cv.s8": "تصميم جرافيك", "cv.s8.v": "متوسط",
       "cv.edu.h": "التعليم",
@@ -64,7 +64,7 @@
       "cv.tools.design": "تصميم",
       "cv.tools.office": "أوفيس وتحليل بيانات",
       "cv.tools.audio": "صوت وتفريغ",
-      "cv.tools.audio.tool": "تفريغ صوتي تلقائي (Instinct)",
+      "cv.tools.audio.tool": "قيد التعلم",
       "cv.tools.delivery": "تسليم ومشاركة",
       "footer.name": "عبد الرحمن سليمان"
     },
@@ -114,7 +114,7 @@
       "cv.s3": "Captions & text sync", "cv.s3.v": "Advanced",
       "cv.s4": "Content card design", "cv.s4.v": "Advanced",
       "cv.s5": "Excel — dashboards, formulas, charts", "cv.s5.v": "Advanced",
-      "cv.s6": "Data analysis & reporting", "cv.s6.v": "to be set",
+      "cv.s6": "Data analysis & reporting", "cv.s6.v": "Advanced",
       "cv.s7": "Word & PowerPoint", "cv.s7.v": "Advanced",
       "cv.s8": "Graphic design", "cv.s8.v": "Intermediate",
       "cv.edu.h": "Education",
@@ -129,7 +129,7 @@
       "cv.tools.design": "Design",
       "cv.tools.office": "Office & data analysis",
       "cv.tools.audio": "Audio & transcription",
-      "cv.tools.audio.tool": "Automatic transcription (Instinct)",
+      "cv.tools.audio.tool": "Currently learning",
       "cv.tools.delivery": "Delivery & sharing",
       "footer.name": "Abdulrahman Suleiman"
     }
