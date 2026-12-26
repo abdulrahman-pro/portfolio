@@ -27,7 +27,7 @@ subfolder of the GitHub Pages repo. Change it if the preview ever moves.
     src/main.tsx                React entry
     src/App.tsx                 section order: Hero, Marquee, About, Services, Projects, Contact
     src/index.css               @font-face for Tajawal, base styles, RTL helpers
-    src/lib/data.ts             ALL copy and content: name, tagline, services, projects, contact
+    src/lib/data.ts             project data: titles, categories, durations, still/video paths
     src/components/Hero.tsx     nav + gradient name + tagline + contact pill + magnetic portrait
     src/components/Marquee.tsx  two scroll-driven rows of 420x270 stills
     src/components/About.tsx    corner stills, gradient heading, word-reveal paragraph
@@ -37,7 +37,8 @@ subfolder of the GitHub Pages repo. Change it if the preview ever moves.
     src/components/ui/          Magnet, FadeIn, AnimatedText, GradientPill, GhostButton
 
 ## Content and assets
-- `src/lib/data.ts` holds every Arabic string. Edit there, not in the components.
+- Project titles and metadata live in `src/lib/data.ts`; the hero, about, services and
+  contact copy sits inline at the top of each component in `src/components/`.
 - `public/portrait.png` is the cut-out of Abdulrahman on a transparent background
   (segmentation only, no retouching, edges de-fringed against the yellow backdrop).
 - `public/logo.webp` is the «موقع الفنان» brand mark, unstretched and unaltered;
